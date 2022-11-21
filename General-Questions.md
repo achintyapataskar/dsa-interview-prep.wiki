@@ -1,1 +1,1 @@
-Write a program to implement a hashmap.
+Miscellaneous questions

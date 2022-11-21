@@ -1,0 +1,28 @@
+## Write an implementation of a hashmap in JAVA, and traverse it using an iterator.
+```java
+Map<String, Integer> stringLengthMap = new HashMap<String, Integer>();
+System.out.println("Map Created");
+stringLengthMap.put("one", 3);
+stringLengthMap.put("two", 3);
+stringLengthMap.put("three", 5);
+            
+Set slmSet = stringLengthMap.entrySet();
+Iterator it = slmSet.iterator();
+while(it.hasNext()) {
+  Map.Entry entry = (Map.Entry)it.next();
+  System.out.println(entry.getKey() + " " + entry.getValue());
+}
+   
+```
+
+***
+
+**Q1.**  Why can't we iterate over maps using iterators?
+
+**Q2.**  This method is used to remove elements from a map. Write an example of it.
+
+**Q3.**  How will you iterate without `Iterator` over a map?
+
+**A.** Iterators work only on collections. Maps are not collections.
+
+***

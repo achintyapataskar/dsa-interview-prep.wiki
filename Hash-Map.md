@@ -23,6 +23,14 @@ while(it.hasNext()) {
 
 **Q3.**  How will you iterate without `Iterator` over a map?
 
-**A.** Iterators work only on collections. Maps are not collections.
+**Q4.**  A hashmap can have only multiple null keys, and multiple null values. True/False?
+
+**Q5.**  HashMap extends ____ class and implements ____ interface.
+
+**A1.** Iterators work only on collections. Maps are not collections.
+
+**A4.** `False` there can be only one null key, and multiple null values.
+
+**A5.** Extends `AbstractMap` and implements `Map` Interface.
 
 ***

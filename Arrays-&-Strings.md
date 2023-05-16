@@ -49,12 +49,9 @@ for(int i = 0; i < s.length(); i++) {
 
 **ArrayIndexOutOfBoundsException** and **StringIndexOutOfBoundsException**
 
-## Which of these two ways to obtain character at an index in a string is correct in java?
-### String s = ...
-### 1. `s[i];`
-### 2. `s.charAt(i);`
+## Which of these two ways to obtain character at an index in a string is correct in java? `s[i]` or `s.charAt(i)`?
 
-No 2 is correct. No 1 can be used only for arrays.
+`s.charAt(i)` is correct. `s[i]` can be used only for arrays.
 
 ## What are the two ways to obtain character at an index in a string?
 

@@ -28,5 +28,3 @@ for(int i = 0; i < arr.length; i++) {
 ```
 
 ## Coding questions to redo
-
-1. Palindrome Number https://leetcode.com/problems/palindrome-number/

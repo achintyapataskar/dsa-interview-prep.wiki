@@ -53,10 +53,6 @@ for(int i = 0; i < s.length(); i++) {
 
 `s.charAt(i)` is correct. `s[i]` can be used only for arrays.
 
-## What are the two ways to obtain character at an index in a string?
-
-
-
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/

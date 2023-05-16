@@ -25,3 +25,8 @@ int arr[] = new int[10];
 for(int i = 0; i < arr.length; i++) {
   System.out.println(arr[i]);
 }
+```
+
+## Coding questions to redo
+
+1. Palindrome Number https://leetcode.com/problems/palindrome-number/

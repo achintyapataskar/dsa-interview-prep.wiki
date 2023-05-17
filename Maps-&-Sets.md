@@ -1,3 +1,8 @@
+## Is the syntax `Set<type> setName = new Set<type>();` correct to declare a set?
+
+No, since set is actually an interface, it can't be instantiated. It must be created with the constructor of a concrete class.
+Such as `HashSet`. `Set<type> setName = new HashSet<type>();`
+
 ## Write an implementation of a hashmap in JAVA, and traverse it using an iterator.
 ```java
 Map<String, Integer> stringLengthMap = new HashMap<String, Integer>();

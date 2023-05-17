@@ -53,7 +53,11 @@ for(int i = 0; i < s.length(); i++) {
 
 `s.charAt(i)` is correct. `s[i]` can be used only for arrays.
 
-## 7. Coding questions to redo
+## 7. How many methods exist in java to get substring? Name them all.
+
+There are two methods to get substring in java. `s.substring(startIndex)` and `s.substring(startIndex, lastIndex)`. They are override methods.
+
+## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/
 2. 

@@ -61,11 +61,22 @@ There are two methods to get substring in java. `s.substring(startIndex)` and `s
 
 Yes, they do. The values of start and end must be within bounds of string length.
 
+## 9. Which methods are used to check if strings are equal in java? Describe the syntax use of each such method.
+
+`string1.equals(string2)` - compares content of two strings
+
+`string1 == string2` - compares the reference of two strings, not their content.
+
+`string1.compareTo(string2)` - compares two strings lexicoragphically(in dictionary order); returns -1 if first string is smaller, +1 if second string is smaller, and 0 if both strings are equal.(Think of it as if subracting string2 from string1).
+
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/
 >Try with switch case within switch case.
 2. Longest Common Prefix https://leetcode.com/problems/longest-common-prefix
 > Try with binary search once.
+3. https://leetcode.com/problems/check-distances-between-same-letters/
+> Write code as neat, and clean as possible.
+>It will be challenging to see which data structures will be best suited for the job.
 
 

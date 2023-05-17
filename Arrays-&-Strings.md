@@ -45,7 +45,7 @@ for(int i = 0; i < s.length(); i++) {
 }
 ```
 
-## 5. This exception is always to be kept in mind when accessing array/string elements.
+## 5. This exception is always to be kept in mind when accessing array/string elements. 
 
 **ArrayIndexOutOfBoundsException** and **StringIndexOutOfBoundsException**
 
@@ -57,7 +57,15 @@ for(int i = 0; i < s.length(); i++) {
 
 There are two methods to get substring in java. `s.substring(startIndex)` and `s.substring(startIndex, lastIndex)`. They are override methods.
 
+## 8. Do the methods in question 7 give `StringIndexOutOfBoundsException` ?
+
+Yes, they do. The values of start and end must be within bounds of string length.
+
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/
-2. 
+>Try with switch case within switch case.
+2. Longest Common Prefix https://leetcode.com/problems/longest-common-prefix
+> Try with binary search once.
+
+

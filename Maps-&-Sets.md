@@ -20,6 +20,10 @@ while(it.hasNext()) {
    
 ```
 
+## This method is used to compare contents of two maps. Name it, with syntax.
+
+`map1.equals(map2)`
+
 ***
 
 **Q1.**  Why can't we iterate over maps using iterators?

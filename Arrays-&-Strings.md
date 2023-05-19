@@ -72,11 +72,14 @@ Yes, they do. The values of start and end must be within bounds of string length
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/
->Try with switch case within switch case.
+> Try with switch case within switch case.
 2. Longest Common Prefix https://leetcode.com/problems/longest-common-prefix
 > Try with binary search once.
-3. https://leetcode.com/problems/check-distances-between-same-letters/
+3. Distance between same letters https://leetcode.com/problems/check-distances-between-same-letters/
 > Write code as neat, and clean as possible.
->It will be challenging to see which data structures will be best suited for the job.
+> It will be challenging to see which data structures will be best suited for the job.
+4. Events have conflict https://leetcode.com/problems/determine-if-two-events-have-conflict/
+> Question is lot more challenging to get right the first time.
+> Check if you have written all your cases.
 
 

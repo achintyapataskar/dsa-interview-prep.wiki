@@ -69,6 +69,14 @@ Yes, they do. The values of start and end must be within bounds of string length
 
 `string1.compareTo(string2)` - compares two strings lexicoragphically(in dictionary order); returns -1 if first string is smaller, +1 if second string is smaller, and 0 if both strings are equal.(Think of it as if subracting string2 from string1).
 
+## Which data structure will we use if we want an array to which elements can be added to/removed from?
+
+ArrayList.
+
+`ArrayList<String> strList = new ArrayList<String>();`
+
+## Write functions with syntax to do the following in ArrayList: (1) add an element, (2) remove an element, (3) modify an element.
+
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/

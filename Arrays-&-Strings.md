@@ -77,6 +77,16 @@ ArrayList.
 
 ## Write functions with syntax to do the following in ArrayList: (1) add an element, (2) remove an element, (3) modify an element.
 
+## How to sort an array list in both ascending, and descending orders? Give syntax.
+
+Using methods of the Collection class.
+
+`sort()` is used to sort in ascending order. `Collections.sort(listName)`;
+
+`reverseOrder()` is used to sort in descending order. `Collections.sort(listName, Collections.reverseOrder());`
+
+Make sure that listName is an array list.
+
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/

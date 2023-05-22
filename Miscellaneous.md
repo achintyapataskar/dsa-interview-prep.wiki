@@ -10,3 +10,7 @@
 2. Don't use the `if(!someBooleanVariable) {...}` construct in java. Java has boolean variables, so u can just use `someBooleanVariable == false`.
 
 3. When you are manipulating multiple arrays in a single loop, try to write BoundConditions in the for loop condition for each array. This way, they will keep the loop clean and there will be centralized conditions
+
+4. When iterating over an arraylist type of data structure, it is best to mention `i` in your loop variable. eg. start index is `si` and last index is `li`
+
+5. Before exiting the loop, always check if you have incremented/decremented the loop variable or not.

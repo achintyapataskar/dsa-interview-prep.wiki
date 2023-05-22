@@ -75,7 +75,15 @@ ArrayList.
 
 `ArrayList<String> strList = new ArrayList<String>();`
 
-## Write functions with syntax to do the following in ArrayList: (1) add an element, (2) remove an element, (3) modify an element.
+## Write functions with syntax to do the following in ArrayList: (1) add an element, (2) remove an element, (3) modify an element, (4) remove all elements.
+
+ArrayList<Integer> al = new ArrayList<Integer>();
+
+1. `al.add(1);` adds element at end of arraylist. `al.add(20, 5000);` adds element 5000 at position 20 in arraylist.
+
+2. `remove(Object o)` removes first occurrence of object o; `remove(index);` remove element at index.
+
+3. `set(int position, Element newValue);` is used to set newValue at element in position.
 
 ## How to sort an array list in both ascending, and descending orders? Give syntax.
 
@@ -101,3 +109,16 @@ Make sure that listName is an array list.
 > Check if you have written all your cases.
 5. Find the town judge https://leetcode.com/problems/find-the-town-judge
 > Read the question properly. Plan your entire approach in advance(keeping code in mind and on paper) and then only proceed to begin coding. Reduce extraneous syntax if possible.
+6. Longest Increasing Continous Subsequence https://leetcode.com/problems/longest-continuous-increasing-subsequence/
+> Mind the edge cases.
+> Make good use of flags.
+7. Summary ranges https://leetcode.com/problems/summary-ranges
+> when comparing two wrapper class numbers it is better to use subtraction.
+> when iterating over an arraylist type of data structure, it is best to mention `i` in your loop variable. eg. start index is `si` and last index is `li`
+> before exiting the loop, always check if you have incremented/decremented the loop variable or not.
+> try to print out the output by yourself in the required format instead of returning the answer string. It is a good exercise.
+8. Equivalent dominoes pairs https://leetcode.com/problems/number-of-equivalent-domino-pairs
+> This problem is much harder than it looks.
+> This is one of those typical cases in which the straight forward approach that comes to mind gives you a TLE. The hint is to take a look at the restrictions, and prepare some metadata that can help in faster processing.
+> Be careful of what expression you use. Sometimes you just go with what algorithm is in your head and it ends up being not what the code does. Practice will help to minimise this problem I think. Always think if this expression actually does what you intend it to do. Start with a simple, localized test case; add complexity to it as required.
+> Also, check out the commented out solution you have put on leetcode. It was the inspiration behind the actual solution.

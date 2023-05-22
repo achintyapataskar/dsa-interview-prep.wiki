@@ -99,5 +99,5 @@ Make sure that listName is an array list.
 4. Events have conflict https://leetcode.com/problems/determine-if-two-events-have-conflict/
 > Question is lot more challenging to get right the first time.
 > Check if you have written all your cases.
-
-
+5. Find the town judge https://leetcode.com/problems/find-the-town-judge
+> Read the question properly. Plan your entire approach in advance(keeping code in mind and on paper) and then only proceed to begin coding. Reduce extraneous syntax if possible.

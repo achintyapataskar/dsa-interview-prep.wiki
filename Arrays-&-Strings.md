@@ -99,8 +99,12 @@ Make sure that listName is an array list.
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/
 > Try with switch case within switch case.
+> See latest submission.
 2. Longest Common Prefix https://leetcode.com/problems/longest-common-prefix
 > Try with binary search once.
+> See latest submission which does not use sorting. Only letters analysis.
+> Try to reduce the number of things that need to be monitored to check state of the task your code is performing.
+> In this particular case, an index of last common character in all strings is sufficient to solve the problem.
 3. Distance between same letters https://leetcode.com/problems/check-distances-between-same-letters/
 > Write code as neat, and clean as possible.
 > It will be challenging to see which data structures will be best suited for the job.

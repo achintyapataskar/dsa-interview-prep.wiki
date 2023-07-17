@@ -164,3 +164,5 @@ h. `boolean isEq = s1.equals(s2); // compares content boolean isEq = s1 == s2; /
 > This is one of those typical cases in which the straight forward approach that comes to mind gives you a TLE. The hint is to take a look at the restrictions, and prepare some metadata that can help in faster processing.
 > Be careful of what expression you use. Sometimes you just go with what algorithm is in your head and it ends up being not what the code does. Practice will help to minimise this problem I think. Always think if this expression actually does what you intend it to do. Start with a simple, localized test case; add complexity to it as required.
 > Also, check out the commented out solution you have put on leetcode. It was the inspiration behind the actual solution.
+9. Distance in circular array https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/
+> We often use variables in a combination in expressions to try and get the result of something we are thinking in plain english. It will help to know what is the exact value of the variable(make up a small situation on the spot to get the numbers.)

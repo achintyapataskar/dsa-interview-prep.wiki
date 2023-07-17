@@ -132,6 +132,9 @@ h. `boolean isEq = s1.equals(s2); // compares content boolean isEq = s1 == s2; /
 
 ***
 
+### 15. How will you add/delete elements to an array in java?
+
+You can't add/delete elements from an array in java. Arrays are immutable in java.
 
 ## Coding questions to redo
 

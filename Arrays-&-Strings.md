@@ -95,6 +95,44 @@ Using methods of the Collection class.
 
 Make sure that listName is an array list.
 
+## 13. String literals are created newly in Java. True/False
+
+False. String literals are searched for in the 'string constants pool' first. If they are not found there, then new literal is created.
+
+***
+
+## 14. Write examples to accomplish the following with String functions. Write full examples, and also mention which method alters the string.
+
+### a. split a string
+### b. remove spaces from ends of string
+### c. get a substring from a string
+### d. check if a substring exists in a string
+### e. replace a substring in a string
+### f. get index of a character or substring
+### g. change case of a string
+### h. check if two strings are equal(list all methods)
+
+### Answers
+
+a. `String[] strArray = str.split(",");` does not alter string;
+
+b. `String s = str.trim();` does not alter string;
+
+c. `String subs = str.substring(beginIndex, endIndex);` `String subs = str.substring(beginIndex);`  does not alter string
+
+d. `boolean hasSubstring = str.contains(str2)`; does not alter string
+
+e. `String newString = s.replace(old, new)`; does not alter string
+
+f. `Integer index = str.getIndex(substring);` does not alter string
+
+g. `String lowerCase = str.toLowerCase(); String upperCase = str.toUpperCase();` does not alter string
+
+h. `boolean isEq = s1.equals(s2); // compares content boolean isEq = s1 == s2; // compares only objects not content || Integer isEq = s1.compareTo(s2) // compares content 0(equal), -1(s1<s2), +1(s1>s2)`
+
+***
+
+
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/

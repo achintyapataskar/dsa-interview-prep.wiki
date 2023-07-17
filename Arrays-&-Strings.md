@@ -166,3 +166,5 @@ h. `boolean isEq = s1.equals(s2); // compares content boolean isEq = s1 == s2; /
 > Also, check out the commented out solution you have put on leetcode. It was the inspiration behind the actual solution.
 9. Distance in circular array https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/
 > We often use variables in a combination in expressions to try and get the result of something we are thinking in plain english. It will help to know what is the exact value of the variable(make up a small situation on the spot to get the numbers.)
+10. Spellcheck https://leetcode.com/problems/vowel-spellchecker/
+> Think of how you can reduce vowel check operations. Think of all operations that you will be doing, and which one you can optimize before you can start coding.

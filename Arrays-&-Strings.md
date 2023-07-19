@@ -142,7 +142,7 @@ LinkedList was deprecated due to its poor performance owning to the fact that no
 
 Sun MS created ArrayList to replace LinkedList with node address stored in Associative memory, and value stored in heap memory.
 
-
+## 17. 
 ***
 ***
 ## Coding questions to redo

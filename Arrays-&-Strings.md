@@ -142,7 +142,17 @@ LinkedList was deprecated due to its poor performance owning to the fact that no
 
 Sun MS created ArrayList to replace LinkedList with node address stored in Associative memory, and value stored in heap memory.
 
-## 17. 
+## 17. Write methods of ArrayList to iterate through using Listiterator.
+
+```
+List l = new ArrayList();
+ListIterator li = l.getIterator();
+while(li.hasNext()) {
+   System.out.println(li.next());
+}
+```
+
+
 ***
 ***
 ## Coding questions to redo

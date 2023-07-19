@@ -132,10 +132,19 @@ h. `boolean isEq = s1.equals(s2); // compares content boolean isEq = s1 == s2; /
 
 ***
 
-### 15. How will you add/delete elements to an array in java?
+## 15. How will you add/delete elements to an array in java?
 
 You can't add/delete elements from an array in java. Arrays are immutable in java.
 
+## 16. Why was LinkedList class deprecated and which class has replaced it now? How does this new class improve performance?
+
+LinkedList was deprecated due to its poor performance owning to the fact that node address, and value both are stored in heap memory.
+
+Sun MS created ArrayList to replace LinkedList with node address stored in Associative memory, and value stored in heap memory.
+
+
+***
+***
 ## Coding questions to redo
 
 1. Roman to Integer https://leetcode.com/problems/roman-to-integer/

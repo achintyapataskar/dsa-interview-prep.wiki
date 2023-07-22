@@ -1,8 +1,15 @@
-## 1. How to declare a String in java?
+## 1. How to declare a String in java? List with all the Classes/Constructors that can be used. Comment one line about each.
 
 ``` java
-String s = new String("Hello World");
-String s = "Hello world";
+String s = new String("Hello World"); -- creates new string object every time it is executed
+
+String s = "Hello world"; -- returns same string literal from string pool even for new varaibles
+
+StringBuffer s = new StringBuffer("Hello world"); -- created mutable strings
+
+StringBuffer s = new StringBuffer(String/StringBuffer/StringBuilder/Character[]); -- can use all these in constructor
+
+StringBuilder s = new Stringbuilder("Hello world"); -- creates mutable strings
 ```
 
 ## 2. Write ALL syntax to declare arrays of fixed size of primitive types
@@ -144,15 +151,23 @@ Sun MS created ArrayList to replace LinkedList with node address stored in Assoc
 
 ## 17. Write methods of ArrayList to iterate through using Listiterator.
 
-```
+```java
 List l = new ArrayList();
 ListIterator li = l.getIterator();
 while(li.hasNext()) {
    System.out.println(li.next());
 }
 ```
+## 18. Write important StringTokenizermethods
 
-
+```java
+StringTokenizer st = new StringTokenizer(String);
+int number_of_tokens = st.countTokens();
+while(st.hasMoreTokens()) {
+  String tok = st.nextToken();
+  SOP(tok);
+}
+```
 ***
 ***
 ## Coding questions to redo

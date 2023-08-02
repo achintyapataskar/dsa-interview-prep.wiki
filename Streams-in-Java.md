@@ -14,3 +14,9 @@ False. Streams cannot modify underlying data. They only read data from collectio
 
 A terminal operation is one in which the stream is considered consumed. No further stream operations are allowed after this. These functions return other than stream type of data.
 eg. forEach(), collect().
+
+## 5. What is a flat map?
+
+## 6. What is short-circuiting?
+
+Short-circuiting means limiting a stream. It is an operation which can even convert an infinite stream into a finite one.

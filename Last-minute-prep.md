@@ -27,6 +27,11 @@ A. Hashmap is a list of heads of link lists. When an entry is made into hashmap,
 
 yes, it does. and its hashcode is always zero.
 
+## 8. Which is true for TreeMap? a) it preserves order of insertion b) it allows null as key
+
+A. a) No. it doesn't preserve order of insertion. It keeps keys in sorted order.
+   b) No. it doesn't allow null as key
+
 ***
 ## 1. What is meant by stack in java follows LIFO?
 

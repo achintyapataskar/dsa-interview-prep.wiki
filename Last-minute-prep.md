@@ -23,6 +23,10 @@ A. When a bucket grows beyond a certain threshold in HashMap, java automatically
 
 A. Hashmap is a list of heads of link lists. When an entry is made into hashmap, hash value of key is calculated which is usually a very big integer, and this needs to be shortened to map it to a link-list/bucket in the hash map. Then, this <key, value> pair is sent to be added into the list of that head. When a get operation is done, hash value of key is calculated, index is calculated and then we iterate through the link-list till we encounter the the match. This match is then returned.
 
+## 7. Does hashmap allow null as key?
+
+yes, it does. and its hashcode is always zero.
+
 ***
 ## 1. What is meant by stack in java follows LIFO?
 

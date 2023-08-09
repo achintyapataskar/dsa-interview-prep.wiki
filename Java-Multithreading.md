@@ -107,3 +107,13 @@ A. yeild(); join(); sleep();
 ## 21. Explain the use of yeild method.
 
 A. yeild() method is used to pause a thread and then give a chance to another thread of the same OR higher priority.
+
+## 22. What is a native method?
+
+A. A native method is a method which is not written in java, it is written in another language, and relies on system-specific details. This makes code less portable.
+
+## 23. What is the difference between join() and yeild() methods?
+
+A. yeild is called to make the current executing thread step out of memory if any other thread of higher/same priority is present in queue, and join is used to move the current executing thread out of memory till the thread on which join is called is completed execution.
+
+## 23. 

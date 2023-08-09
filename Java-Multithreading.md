@@ -41,3 +41,29 @@ A. False. start() method can be overriden and it will be given priority over def
 ## 11. This exception is executed when start() method is called once again without stopping the thread.
 
 A. IllegalThreadStateException
+
+## 12. What is Target Runnable in Java?
+
+A. It is the object of Runnable Impl class passed in Thread constructor so that it can make use of start(), and stop() methods in thread, and run() from implemented Runnable class.
+
+## 13. List the 8 ways of thread creation programmatically.
+
+A.    ``` java
+
+      i. Thread t = new Thread();
+
+     ii. Thread t = new Thread(Runnable r);
+
+    iii. Thread t = new Thread(String name);
+
+     iv. Thread t = new Thread(Runnable r, String name);
+
+      v. Thread t = new Thread(ThreadGroup tg, String name);
+
+     vi. Thread t = new Thread(ThreadGroup tg, Runnable r);
+
+    vii. Thread t = new Thread(ThreadGroup tg, Runnable r, String name);
+
+   viii. Thread t = new Thread(ThreadGroup tg, Runnable r, String name, long stackSize);
+
+   ```

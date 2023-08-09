@@ -87,3 +87,23 @@ A.
 
  Thread.MAX_PRIORITY = 10;
 ```
+
+## 17. Because thread priorities are set on all threads, it is always possible to predict which thread will execute first. T/F?
+
+A. False. if two threads have different priorities, the one with higher priority will execute first, but if priorities are the same, then threads can execute in any order.
+
+## 18. How are default priorities assigned to thread?
+
+A. The default priority of any thread is inherited from parent thread, and default priority of main thread is 5.
+
+## 19. Once priority is set, we can guarantee the execution order of threads. T/F
+
+A. False. Sometimes the underlying OS need not support priorities.
+
+## 20. Which 3 methods are used to pause a thread?
+
+A. yeild(); join(); sleep();
+
+## 21. Explain the use of yeild method.
+
+A. yeild() method is used to pause a thread and then give a chance to another thread of the same OR higher priority.

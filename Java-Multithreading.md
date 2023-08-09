@@ -38,4 +38,6 @@ A. Yes, since run is like any other java method, in the user-class it can be ove
 
 A. False. start() method can be overriden and it will be given priority over default start() method of Thread class.
 
-## 11. 
+## 11. This exception is executed when start() method is called once again without stopping the thread.
+
+A. IllegalThreadStateException

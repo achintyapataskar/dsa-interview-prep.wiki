@@ -1,0 +1,33 @@
+## 1. How many threads can be run in Apache Tomcat by default?
+
+A. 60
+
+## 2. What are some important applications of multithreaded programming?
+
+A. Games, multimedia etc.
+
+## 3. Thread programs are run at program level, but processes are run at _____ level
+
+A. Operating System.
+
+## 4. For our jobs to be executed in different thread, jobs have to be _____ of each other. OR Any ____ jobs can be broken into threads.
+
+A. independent
+
+## 5. Another name for run() method which is overriden in user-defined class is called _____
+
+A. JOB
+
+## 6. Which class determines order of execution of threads? Why does it not give constant output?
+
+A. ThreadScheduler. It is part of JVM, and each JVM provides a different implementation so we can't provide any guarantee of order of execution of threads.
+
+## 7. Why can't we use th.run() directly instead of using th.start()?
+
+A. Because th.start() starts a new thread, on the other hand, th.run() executes the normal overriden run method as if it is a simple java method.
+
+## 8. Which are two important activities performed by start() method in Thread class?
+
+A. 1. Register the Thread with thread scheduler 2. Call run() method.
+
+## 9. 

@@ -69,3 +69,21 @@ A.
    viii. Thread t = new Thread(ThreadGroup tg, Runnable r, String name, long stackSize);
 
    ```
+
+## 14. Do all threads in java have names, even if not provided by the programmer?
+
+A. Yes, if no name is provided by the programmer, it is provided by the JVM.
+
+## 15. What is the range of priorities that can be assigned to a thread? Which has min priority and which has max priority?
+
+A. 1(minimum) to 10(maximum).
+
+## 16. Which three constants are usually used to assign priority?
+A. 
+```java
+ Thread.MIN_PRIORITY  = 1; 
+
+ Thread.NORM_PRIORITY = 5;
+
+ Thread.MAX_PRIORITY = 10;
+```

@@ -30,4 +30,12 @@ A. Because th.start() starts a new thread, on the other hand, th.run() executes 
 
 A. 1. Register the Thread with thread scheduler 2. Call run() method.
 
-## 9. 
+## 9. Can run method be overloaded? Is that called from start() method?
+
+A. Yes, since run is like any other java method, in the user-class it can be over-ridden. But, start() will always call no-arg method, run(----) must be called explicitly.
+
+## 10. start() method is final, and cannot be overriden. T/F ?
+
+A. False. start() method can be overriden and it will be given priority over default start() method of Thread class.
+
+## 11. 

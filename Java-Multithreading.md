@@ -48,7 +48,9 @@ A. It is the object of Runnable Impl class passed in Thread constructor so that 
 
 ## 13. List the 8 ways of thread creation programmatically.
 
-A.    ``` java
+A.    
+
+```java
 
       i. Thread t = new Thread();
 

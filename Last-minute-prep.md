@@ -32,6 +32,12 @@ yes, it does. and its hashcode is always zero.
 A. a) No. it doesn't preserve order of insertion. It keeps keys in sorted order.
    b) No. it doesn't allow null as key
 
+## 9. Which exception does the clone() method throw? clone() method is part of the _____ class.
+
+A. CloneNotSupportedException, java.lang.Object
+
+## 10. 
+
 ***
 ## 1. What is meant by stack in java follows LIFO?
 

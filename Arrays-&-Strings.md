@@ -181,6 +181,18 @@ class MyComparator implements Comparator<Integer> {
   }
 }
 ```
+
+## 20. Write a java program to sort an array list of integers using in-built sort method, but all numbers greater than 200 must appear first in sorted order, and others must follow, also in sorted order.
+
+A. 
+```java
+Collections.sort(myList, (a, b) -> {
+  if(a >= 200 && b < 200) return -1;
+  if(b >= 200 && a < 200) return +1;
+  return a - b;
+});
+```
+
 ***
 ***
 ## Coding questions to redo

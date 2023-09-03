@@ -168,6 +168,19 @@ while(st.hasMoreTokens()) {
   SOP(tok);
 }
 ```
+
+## 19. Explain how comparator interface works and write an example of it.
+
+A. Comparator is used in the sort method. `Collections.sort(toSortArray, comparatorObject)`. This comparator object needs to implement the Comparator Interface which can be done as follows:
+
+```java
+class MyComparator implements Comparator<Integer> {
+  public int compare(Integer a, Integer b) {
+    return a - b;
+    //compare function returns -ve if a is to be put before b; positive if b is to be put before a; and negative if both are equal.
+  }
+}
+```
 ***
 ***
 ## Coding questions to redo

@@ -50,3 +50,29 @@ A. Virtual Extension | Defender Method.
 ## 12. What is the use of default methods in interfaces?
 
 A. A default method is used in interface to extend its functionality without affecting already existing implementations. It needs a default or dummy body in the interface.
+
+## 13. A default method can exist within a class also. T/F?
+
+A. False. A default method can exist only in an interface. If you put it in a class, you will get a syntax error.
+
+## 14. Write the output of the following code.
+
+```java
+public interface Interf {
+  void m1();
+  default hashCode() {
+    System.out.println("This is hashcode method.");
+  }
+}
+class Test implements Interf {
+  void m1() {
+   System.out.println("Implemented m1 method");
+  }
+  public static void main(String args[]) {
+    Test t1 = new Test();
+    t1.hashCode();
+  }
+}
+```
+
+A. Compilation error. hashCode is a final method of Object class, it cannot be overriden.

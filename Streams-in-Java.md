@@ -84,3 +84,7 @@ A. True. static methods in interface are to be treated as static methods in clas
 public static void main(String args[]) {}
 ``` 
 they can even be executed without any class at all.
+
+## 16. Why are static methods now allowed in java 8?
+
+A. To be able to add utility methods without creating expensive classes.

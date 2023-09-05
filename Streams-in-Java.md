@@ -96,6 +96,7 @@ A. Predicate -- uses lambda expression to check if parameters evaluate to true o
 Predicate<Integer> isEven = n->n%2==0;
 isEven.test(5);//false
 isEven.test(8);//true
+```
 
 ## 18. Write the names of three methods used to join Predicate objects.
 
@@ -108,4 +109,8 @@ A.
 public interface Function<T, R> {
   public R apply(T t);
 }
+```
 
+## 20. The difference between Consumer and Function is: _____
+
+A. Function requires a return type, but consumer doesn't. Consumer is to be used with those lambda expressions which don't need to return anything.

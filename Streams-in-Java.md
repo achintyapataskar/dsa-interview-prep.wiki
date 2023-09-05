@@ -88,3 +88,24 @@ they can even be executed without any class at all.
 ## 16. Why are static methods now allowed in java 8?
 
 A. To be able to add utility methods without creating expensive classes.
+
+## 17. Write some predefined functional interfaces, with one line explanation and small code sample.
+
+A. Predicate -- uses lambda expression to check if parameters evaluate to true or false -- has only one method `boolean test(T t)`
+```java
+Predicate<Integer> isEven = n->n%2==0;
+isEven.test(5);//false
+isEven.test(8);//true
+
+## 18. Write the names of three methods used to join Predicate objects.
+
+A. and(), or(), and negate()
+
+## 19. Write the declaration of Function pre-defined predicate.
+
+A. 
+```java
+public interface Function<T, R> {
+  public R apply(T t);
+}
+

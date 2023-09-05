@@ -38,3 +38,15 @@ A. It becomes a functional interface, which by definition can contain only one m
 ## 9. Concise code can be written for multithreading in Java which uses lambda expressions. The interface useful for this is _____
 
 A. Runnable. It is also a `@FuncitonalInterface`.
+
+## 10. In an interface in Java, a method can only by `public abstract`. T/F ?
+
+A. False. Since java 8, methods can also be `default` and `static`.
+
+## 11. What are the other names for a default method in an interface?
+
+A. Virtual Extension | Defender Method.
+
+## 12. What is the use of default methods in interfaces?
+
+A. A default method is used in interface to extend its functionality without affecting already existing implementations. It needs a default or dummy body in the interface.

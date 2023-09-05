@@ -33,7 +33,7 @@ g. can't contain
 
 ## 8. What is the restriction on an interface that uses `@FunctionalInterface` annotation?
 
-A. It becomes a functional interface, which by definition can contain only one method and even that has to be abstract.
+A. It becomes a functional interface, which by definition can contain only one abstract method, and the other methods have to be either default or static.
 
 ## 9. Concise code can be written for multithreading in Java which uses lambda expressions. The interface useful for this is _____
 

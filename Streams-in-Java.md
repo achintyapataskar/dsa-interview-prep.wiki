@@ -76,3 +76,11 @@ class Test implements Interf {
 ```
 
 A. Compilation error. hashCode is a final method of Object class, it cannot be overriden.
+
+## 15. In an interface, static methods need to be called by prefacing with Interface name. T/F?
+
+A. True. static methods in interface are to be treated as static methods in classes. They are invoked with Interface name, and if they have
+```java
+public static void main(String args[]) {}
+``` 
+they can even be executed without any class at all.
